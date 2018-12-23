@@ -1,0 +1,7 @@
+#ECM3432-minsky wiki
+
+To generate a new release via Travis CI create a tag in the master branch
+```
+git tag -a v0.1.x -m "v0.1.x"
+git push origin v0.1.x
+```
