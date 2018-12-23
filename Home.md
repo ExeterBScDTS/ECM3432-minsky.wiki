@@ -1,4 +1,4 @@
-#ECM3432-minsky wiki
+# ECM3432-minsky wiki
 
 To generate a new release via Travis CI create a tag in the master branch
 ```
