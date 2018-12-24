@@ -5,3 +5,5 @@ To generate a new release via Travis CI create a tag in the master branch
 git tag -a v0.1.x -m "v0.1.x"
 git push origin v0.1.x
 ```
+
+See https://www.juliaaano.com/blog/2017/04/10/build-and-release-pipeline/
