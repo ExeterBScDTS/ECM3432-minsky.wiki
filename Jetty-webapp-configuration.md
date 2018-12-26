@@ -10,3 +10,5 @@ String v = sc.getInitParameter("my.property.name");
 Properties can be set within the WAR file, in ```web.xml``` or in the Jetty deployable descriptor file.  The deployable descriptor file is an XML file with the same name as the WAR file but with ```.xml``` extension rather than ```.war```. This file is placed in the ```webapps``` directory with the WAR file.   
 
 ## Naming properties
+
+The precedence of properties set in different files is not always obvious.  For this reason I have adopted a naming convention where values set in the installation environment have names such as ```minsky.camera.path``` and any default value set in ```web.xml``` is named ```minsky.camera.path.default```. This means both properties are visible to the application, but the internal logic will favour the one without ```.default```.
