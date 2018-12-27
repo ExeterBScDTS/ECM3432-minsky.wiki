@@ -12,3 +12,13 @@ Properties can be set within the WAR file, in ```web.xml``` or in the Jetty depl
 ## Naming properties
 
 The precedence of properties set in different files is not always obvious.  For this reason I have adopted a naming convention where values set in the installation environment have names such as ```minsky.camera.path``` and any default value set in ```web.xml``` is named ```minsky.camera.path.default```. This means both properties are visible to the application, but the internal logic will favour the one without ```.default```.
+
+# Paths and files
+
+https://docs.oracle.com/javase/10/docs/api/java/nio/file/Paths.html
+
+```
+String file = "/etc/passwd";
+List<String> lines = Collections.emptyList();  
+lines = Files.readAllLines(Paths.get(filePath), StandardCharsets.UTF_8)
+```
