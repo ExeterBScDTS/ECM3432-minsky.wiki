@@ -17,7 +17,7 @@ The precedence of properties set in different files is not always obvious.  For 
 
 https://docs.oracle.com/javase/10/docs/api/java/nio/file/Paths.html
 
-```
+``` Java
 String file = "/etc/passwd";
 List<String> lines = Collections.emptyList();  
 lines = Files.readAllLines(Paths.get(filePath), StandardCharsets.UTF_8)
