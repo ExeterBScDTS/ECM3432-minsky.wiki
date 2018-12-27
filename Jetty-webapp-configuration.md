@@ -24,7 +24,7 @@ List<String> lines = Collections.emptyList();
 lines = Files.readAllLines(Paths.get(filePath), StandardCharsets.UTF_8)
 ```
 For paths relative to the webapp home, i.e. files bundled within the webapp, use ```ServletContext``` e.g.
-```
+``` Java
 ServletContext cntx= req.getServletContext();
 String filename = cntx.getRealPath("images/test.png");
 File file = new File(filename);
