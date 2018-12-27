@@ -17,8 +17,16 @@ The precedence of properties set in different files is not always obvious.  For 
 
 https://docs.oracle.com/javase/10/docs/api/java/nio/file/Paths.html
 
+For absolute paths use ```java.nio.file.Paths.get()``` e.g.
 ``` Java
 String file = "/etc/passwd";
 List<String> lines = Collections.emptyList();  
 lines = Files.readAllLines(Paths.get(filePath), StandardCharsets.UTF_8)
+```
+For paths relative to the webapp home, i.e. files bundled within the webapp, use ```ServletContext``` e.g.
+```
+ServletContext cntx= req.getServletContext();
+String filename = cntx.getRealPath("images/test.png");
+File file = new File(filename);
+FileInputStream in = new FileInputStream(file);
 ```
