@@ -20,3 +20,25 @@ Jan 04 19:53:26 raspberrypi systemd[1]: Failed to start LSB: DHCP server.
 Jan 04 19:53:26 raspberrypi systemd[1]: isc-dhcp-server.service: Unit entered failed state.
 Jan 04 19:53:26 raspberrypi systemd[1]: isc-dhcp-server.service: Failed with result 'exit-code'.
 ```
+
+```
+sudo /etc/init.d/isc-dhcp-server start
+
+$ systemctl status isc-dhcp-server.service
+● isc-dhcp-server.service - LSB: DHCP server
+   Loaded: loaded (/etc/init.d/isc-dhcp-server; generated; vendor preset: enabled)
+   Active: failed (Result: exit-code) since Fri 2019-01-04 19:56:14 UTC; 16s ago
+     Docs: man:systemd-sysv-generator(8)
+  Process: 5866 ExecStart=/etc/init.d/isc-dhcp-server start (code=exited, status=1/FAILURE)
+
+Jan 04 19:56:12 raspberrypi dhcpd[5878]: 
+Jan 04 19:56:12 raspberrypi dhcpd[5878]: 
+Jan 04 19:56:12 raspberrypi dhcpd[5878]: Not configured to listen on any interfaces!
+Jan 04 19:56:12 raspberrypi dhcpd[5878]: 
+Jan 04 19:56:14 raspberrypi isc-dhcp-server[5866]: Starting ISC DHCPv4 server: dhcpdcheck syslog for diagnostics. ... faile
+Jan 04 19:56:14 raspberrypi isc-dhcp-server[5866]:  failed!
+Jan 04 19:56:14 raspberrypi systemd[1]: isc-dhcp-server.service: Control process exited, code=exited status=1
+Jan 04 19:56:14 raspberrypi systemd[1]: Failed to start LSB: DHCP server.
+Jan 04 19:56:14 raspberrypi systemd[1]: isc-dhcp-server.service: Unit entered failed state.
+Jan 04 19:56:14 raspberrypi systemd[1]: isc-dhcp-server.service: Failed with result 'exit-code'.
+```
