@@ -13,3 +13,11 @@ To see options use -
 ```sh
 mjpg_streamer -i "input_raspicam.so --help"
 ```
+
+
+# Manipulating the images
+
+It's easy to rotate and scale images in Java, but it's quite CPU intensive for the RPi, so better to do this
+on the client browser.
+
+<https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images>
