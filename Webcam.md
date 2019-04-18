@@ -15,7 +15,7 @@ mjpg_streamer -i "input_raspicam.so --help"
 ```
 
 
-# Manipulating the images
+## Manipulating the images
 
 It's easy to rotate and scale images in Java, but it's quite CPU intensive for the RPi, so better to do this
 on the client browser.
