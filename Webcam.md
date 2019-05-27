@@ -25,6 +25,7 @@ on the client browser.
 ## USB camera
 
 ```sh
-## to specify a certain device, framerage and resolution for the input plugin:
-# ./mjpg_streamer -i "input_uvc.so -d /dev/video2 -r 320x240 -f 10"
+sudo mjpg_streamer -i "./input_uvc.so -n -f 30 -r 640x480 -d /dev/video0"  -o "output_file.so -f /run -s 2 -l camera.jpg"
 ```
+```
+
