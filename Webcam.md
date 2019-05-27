@@ -21,3 +21,10 @@ It's easy to rotate and scale images in Java, but it's quite CPU intensive for t
 on the client browser.
 
 <https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images>
+
+## USB camera
+
+```sh
+## to specify a certain device, framerage and resolution for the input plugin:
+# ./mjpg_streamer -i "input_uvc.so -d /dev/video2 -r 320x240 -f 10"
+```
