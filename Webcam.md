@@ -25,7 +25,6 @@ on the client browser.
 ## USB camera
 
 ```sh
-sudo mjpg_streamer -i "./input_uvc.so -n -f 30 -r 640x480 -d /dev/video0"  -o "output_file.so -f /run -s 2 -l camera.jpg"
-```
+sudo mjpg_streamer -i "input_uvc.so -n -f 5 -r 1024x576 -d /dev/video0"  -o "output_file.so -f /run -s 10 -l camera.jpg"
 ```
 
