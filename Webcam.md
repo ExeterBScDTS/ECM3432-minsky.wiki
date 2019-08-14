@@ -22,6 +22,8 @@ on the client browser.
 
 <https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API/Tutorial/Using_images>
 
+See also <https://www.w3schools.com/css/tryit.asp?filename=trycss3_transform_rotate>
+
 ## USB camera
 
 ```sh
