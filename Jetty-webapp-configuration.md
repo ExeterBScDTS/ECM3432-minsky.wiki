@@ -1,4 +1,28 @@
-# Properties
+## Building warfiles
+
+### pom.xml
+
+```xml
+    <groupId>minskyOne</groupId>
+    <artifactId>minskyOne</artifactId>
+    <version>0.1</version>
+    <packaging>war</packaging>
+```
+
+### jetty-web.xml
+
+```xml
+<Configure>
+    <Set name="contextPath">/minskyOne-0.1</Set>
+    <Set name="war"><SystemProperty name="jetty.home" default="."/>/</Set>
+</Configure>
+```
+
+### Other files
+
+The application name, as it appears in the webapp url, is used by SimpleWebappTest.war 
+
+## Properties
 
 Properties are accessed like this -
 ``` Java
