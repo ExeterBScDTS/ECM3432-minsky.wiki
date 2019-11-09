@@ -37,7 +37,7 @@ Properties can be set within the WAR file, in ```web.xml``` or in the Jetty depl
 
 The precedence of properties set in different files is not always obvious.  For this reason I have adopted a naming convention where values set in the installation environment have names such as ```minsky.camera.path``` and any default value set in ```web.xml``` is named ```minsky.camera.path.default```. This means both properties are visible to the application, but the internal logic will favour the one without ```.default```.
 
-# Paths and files
+## Paths and files
 
 https://docs.oracle.com/javase/10/docs/api/java/nio/file/Paths.html
 
@@ -54,3 +54,8 @@ String filename = cntx.getRealPath("images/test.png");
 File file = new File(filename);
 FileInputStream in = new FileInputStream(file);
 ```
+## Authentication
+
+<https://www.eclipse.org/jetty/documentation/current/configuring-security.html>
+
+<https://www.eclipse.org/jetty/javadoc/9.4.22.v20191022/org/eclipse/jetty/security/JDBCLoginService.html>
