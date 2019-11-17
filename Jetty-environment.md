@@ -22,3 +22,5 @@ minsky-base/
         minskyOne-0.2.war
         minskyOne-0.2.xml
 ```
+
+Can't gte JDBC auth to work.  Try this https://www.eclipse.org/jetty/documentation/current/jaas-support.html
