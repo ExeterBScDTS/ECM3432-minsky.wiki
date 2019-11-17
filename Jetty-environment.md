@@ -5,8 +5,8 @@ The configuration described here assumes the web application is deployed using a
 ```
 minsky-base/
     etc/
-        realm.properties  **
-        test-realm.xml  **
+        realm.properties  - auth
+        test-realm.xml  - auth
     jetty/
     lib/
         ext/
@@ -17,7 +17,7 @@ minsky-base/
         deploy.ini
         http.ini
         jsp.ini
-        myapp.ini  **
+        myapp.ini  - auth
     webapps/
         minskyOne-0.2.war
         minskyOne-0.2.xml
