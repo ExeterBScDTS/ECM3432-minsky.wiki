@@ -5,11 +5,20 @@ The configuration described here assumes the web application is deployed using a
 ```
 minsky-base/
     etc/
+        realm.properties
+        test-realm.xml
     jetty/
+
     lib/
+        ext/
     logs/
     resources/
     start.d/
+        console-capture.ini
+        deploy.ini
+        http.ini
+        jsp.ini
+        myapp.ini
     webapps/
         minskyOne-0.2.war
         minskyOne-0.2.xml
