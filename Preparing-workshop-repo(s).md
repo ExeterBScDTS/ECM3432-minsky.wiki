@@ -11,3 +11,11 @@ git clone git@github.com:ExeterBScDTS/ECM3432-minsky.git --branch 2020-project -
 ## Delete the .git directory
 
 ## Copy files to the new project repository
+
+## Update travis config
+
+```sh
+$ travis setup releases --com
+```
+
+See <https://docs.travis-ci.com/user/deployment/releases/>
